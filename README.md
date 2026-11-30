@@ -4,6 +4,8 @@ Propiedad Intelectual y moda: una asignatura impulsada por IA. Su nombre viene d
 
 **Usar la app:** https://fborrasumh.github.io/originalia/
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699415.svg)](https://doi.org/10.5281/zenodo.24699415)
+
 **Idiomas:** español (por defecto), inglés y portugués; selector en la barra superior (o `?lang=en` / `?lang=pt` en la URL). La interfaz y la IA trabajan en los tres idiomas; el contenido jurídico (Derecho español y de la UE) está en español, como la asignatura.
 
 ## Qué hace
@@ -69,7 +71,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-López Sánchez, C., Pastor Valcárcel, M. C. y Borrás Rocher, F. (2026). *OriginalIA* (v1.0.0) [Software]. (DOI en trámite)
+López Sánchez, C., Pastor Valcárcel, M. C. y Borrás Rocher, F. (2026). *OriginalIA* (v1.0.0) [Software]. DOI: [10.5281/zenodo.24699415](https://doi.org/10.5281/zenodo.24699415)
 
 ## Licencia
 

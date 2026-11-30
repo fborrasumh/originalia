@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "OriginalIA"
+type: software
+authors:
+  - family-names: "López Sánchez"
+    given-names: "Cristina"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Pastor Valcárcel"
+    given-names: "María Cristina"
+    affiliation: "Universidad Miguel Hernández de Elche"
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+doi: "10.5281/zenodo.24699415"
+version: "1.0.0"
+date-released: "2026-12-01"
+url: "https://fborrasumh.github.io/originalia/"
+repository-code: "https://github.com/fborrasumh/originalia"
+license: MIT
